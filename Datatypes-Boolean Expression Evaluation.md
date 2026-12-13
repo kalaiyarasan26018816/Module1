@@ -17,20 +17,21 @@ To write a Python program that evaluates and prints the results of boolean and a
 ## 💻 Program
 # Program to evaluate boolean and arithmetic expressions with True and False
 
-##a = 0 == True
-##b = False == False
-##c = True + True
-##d = False + 9
+a = 0 == True
+b = False == False
+c = True + True
+d = False + 9
 
-##print("a is", a)
-##print("b is", b)
-##print("c:", c)
-##print("d:", d)
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
 
 ### Output
-##a is False
-##b is True
-##c: 2
-##d: 9
+a is False
+b is True
+c: 2
+d: 9
+
 ## Result
-##thus the above program is executed succesfully
+thus the above program is executed succesfully
