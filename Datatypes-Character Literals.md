@@ -17,6 +17,6 @@ print(char1)
 print(char2)
 ## Output
 T
-awith
+a
 ## Result
-yhus the program executed successfuly
+thus the program executed successfuly
